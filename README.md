@@ -8,7 +8,9 @@
 
 ## Project Overview
 
-A low-cost, disposable wristband carrying a copper-acetate colorimetric strip that darkens progressively with
+> **Software prototype** — The demonstration uses synthetic data. No wristband was fabricated or tested with real hydrogen sulphide. Exposure estimates have not been calibrated for workplace safety decisions.
+
+The proposed design uses a low-cost, disposable wristband carrying a copper-acetate colorimetric strip that darkens progressively with
 cumulative H₂S exposure. A phone photographs the strip next to a printed reference colour card; software applies
 lighting correction and an ML regression to quantify the **cumulative dose in ppm·hr**.
 
